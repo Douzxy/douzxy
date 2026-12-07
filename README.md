@@ -4,17 +4,18 @@
 
 ### Hello, I'm Edo Priyatna
 
-I am a **Full-Stack Developer** and **ICT Professional** based in **South Tangerang**. I specialize in building end-to-end web applications that are as functionally robust as they are visually compelling. By day, I architect digital solutions; by the golden hour, I am a **Photographer & Digital Editor** capturing the world through my lens.
+I am a **Full-Stack & Backend Engineer** based in **South Tangerang**. I specialize in building end-to-end web applications and reliable backend systems that are as functionally robust as they are visually compelling. By day, I architect digital solutions; by the golden hour, I am a **Photographer & Digital Editor** capturing the world through my lens.
 
 ---
 
-### Full-Stack Development
+### Engineering & Tech Stack
 
-I bridge the gap between complex backend logic and intuitive frontend experiences. My goal is to write clean, maintainable code that scales, ensuring every project I touch is built on a solid foundation.
+I bridge the gap between high-concurrency backend architecture and intuitive frontend experiences. My goal is to write clean, maintainable, well-tested code that scales cleanly in production.
 
-* **Frontend:** Crafting dynamic interfaces with **Next.js**, **React**, and **TypeScript**.
-* **Backend:** Developing secure and efficient APIs using **Laravel** and **Node.js**.
-* **Database & ICT:** Managing infrastructure and data integrity to ensure seamless performance.
+* **Frontend:** Crafting dynamic, type-safe interfaces with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS**.
+* **Backend:** Building reliable APIs and distributed services using **Go**, **Python (FastAPI)**, **Node.js (TypeScript)**, and **Laravel**.
+* **Database & Caching:** Designing performant data layers with **PostgreSQL**, **MySQL**, and **Redis** (caching, rate limiting, and streams).
+* **Infrastructure & QA:** Shipping production systems with **Docker**, **Linux VPS**, **Nginx**, **Cloudflare**, and automated **CI/CD** pipelines.
 
 ### Photography & Digital Editing
 
